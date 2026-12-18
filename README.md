@@ -1,89 +1,68 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-light.svg">
-  <img alt="Two time rails showing observations, delayed availability, corrections, and an information cutoff" src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/hero-field-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/hero-field-light.svg">
+  <img src="assets/portfolio/hero-field-light.svg" alt="A woven field of mathematical curves, forming a fluid surface" width="100%">
 </picture>
 
 # Joshua de Freitas
 
-Developer tools, simulations, research systems, and whatever else seemed like a good idea at the time. 😈
+Software, design, complex systems, and whatever else seemed like a good idea at the time.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-light.svg" alt="Focus: Developer tools, Autonomous systems, Simulation, Quantitative research, Systems &amp; security" width="480"></picture>
+I work across data, computation and software, with an interest in the way simple rules give rise to complicated behaviour.
 
-### What I build
+## Areas of interest
 
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-light.svg" alt="Developer tools" width="200"></picture><br>
-<sub>Tools for seeing what coding agents and npm scripts are really up to.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-light.svg" alt="Autonomous systems" width="200"></picture><br>
-<sub>Agents that do real work, plus a record of how they did it.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-light.svg" alt="Simulation &amp; GPU" width="200"></picture><br>
-<sub>Simulation and GPU compute that gives the same numbers every time.</sub>
-</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-data-dark.svg"><img src="assets/portfolio/icon-data-light.svg" alt="" width="40"></picture><br><strong>Data Engineering</strong><br><sub>Data pipelines, modelling and systems for working with information.</sub></td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-ai-dark.svg"><img src="assets/portfolio/icon-ai-light.svg" alt="" width="40"></picture><br><strong>Artificial Intelligence</strong><br><sub>Learning systems, representation and intelligent behaviour.</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-light.svg" alt="Quantitative research" width="200"></picture><br>
-<sub>Point-in-time data, careful evaluation, and the occasional null result.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-light.svg" alt="Research infrastructure" width="200"></picture><br>
-<sub>Claims written down before the data shows up, so a study can't quietly change its mind.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-light.svg" alt="Systems &amp; security" width="200"></picture><br>
-<sub>Seeing what install scripts actually do, and keeping local tooling locked down.</sub>
-</td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-science-dark.svg"><img src="assets/portfolio/icon-science-light.svg" alt="" width="40"></picture><br><strong>Computational Science</strong><br><sub>Numerical methods, simulation and reproducible experiments.</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-systems-dark.svg"><img src="assets/portfolio/icon-systems-light.svg" alt="" width="40"></picture><br><strong>Software &amp; Systems</strong><br><sub>Tools, infrastructure and the details that make systems work.</sub></td>
+</tr>
+<tr>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-economics-dark.svg"><img src="assets/portfolio/icon-economics-light.svg" alt="" width="40"></picture><br><strong>Economics &amp; Networks</strong><br><sub>Decisions, interactions and the structures connecting them.</sub></td>
+<td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/icon-design-dark.svg"><img src="assets/portfolio/icon-design-light.svg" alt="" width="40"></picture><br><strong>Computational Design</strong><br><sub>Geometry, visual systems and the expressive side of code.</sub></td>
 </tr>
 </table>
 
-### Current work
+## Sekiya
 
-Some of the more interesting stuff is private, so you get what it does, not the code.
+**Computational Economics & Agentic Games** · Independent scientific initiative
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-light.svg" alt="agentctl, private, v1, Python" width="360"></picture><br>
-Keeps tabs on coding agents: what ran, what finished, what got interrupted, and where to pick it back up.<br>
-<sub>71 tests · 22 live acceptance checks · 4 review rounds</sub>
-</td>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-light.svg" alt="parity, private, v0, Rust · wgpu" width="360"></picture><br>
-Checks that the same computation gives the same answer on different hardware. Harder than it sounds.<br>
-<sub>2 fixtures · equivalence criteria locked in before any backend evidence</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/joshuadefreitas/trace-npm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-trace-npm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-trace-npm-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-trace-npm-light.svg" alt="trace-npm, public, alpha, npm · Linux" width="360"></picture></a><br>
-Shows what npm install scripts actually touch, spawn, and call. Good to know before you run one.<br>
-<sub>Published on npm · strace-based runtime trace</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://sekiyalab.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-sekiya-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-sekiya-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-sekiya-light.svg" alt="Sekiya, public, institute, Python · JavaScript" width="360"></picture></a><br>
-My independent institute. Empirical research on how autonomous agents behave, and technology for understanding difficult systems.<br>
-<sub>7 public studies</sub>
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/sekiya-dark.svg">
+  <img src="assets/portfolio/sekiya-light.svg" alt="Two connected fields of curves, suggesting interacting systems" width="100%">
+</picture>
 
-### More public work
+Sekiya investigates how intelligent agents and economic systems form expectations, interact, adapt and make decisions under uncertainty.
 
-- [**neural-field-study**](https://github.com/joshuadefreitas/neural-field-study) <sub>JavaScript</sub> — A deterministic neural-field model you can replay live in the browser.
-- [**deep-lob**](https://github.com/SekiyaLab/deep-lob) <sub>Python</sub> — A synthetic order-book study of when overlapping windows make a model look smarter than it is.
-- [**release-equivalence**](https://github.com/SekiyaLab/release-equivalence) <sub>Python</sub> — When is a new model release actually the same one? Identity, equivalence, rollback.
-- [**clock-dataset**](https://github.com/SekiyaLab/clock-dataset) <sub>Python</sub> — Point-in-time vs latest data, and how much hindsight sneaks into historical decisions.
-- [**time-series-experiments**](https://github.com/joshuadefreitas/time-series-experiments) <sub>Python</sub> — Forecasting experiments across volatility, regimes, structural breaks and chaos.
+**Computational Economics** — Economic modelling, expectations and uncertainty, econometrics, economic networks, complex systems and computational methods.
 
-### Tools
+**Agentic Games** — Artificial agency, strategic interaction, behavioural game theory, decision-making, cooperation and the collective behaviour of intelligent agents.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-light.svg" alt="Tools: Python, Rust, TypeScript, Node.js, WebGPU, Vulkan, Linux, GitHub Actions" width="480"></picture>
+## Selected public work
 
-[Website](https://joshuadefreitas.github.io) · [LinkedIn](https://www.linkedin.com/in/defreitasjoshua/) · [Sekiya](https://sekiyalab.github.io) · [npm](https://www.npmjs.com/~joshuadefreitas)
+**[Neural Field Study](https://github.com/joshuadefreitas/neural-field-study)**  
+A reproducible, interactive study of activity propagation in a synthetic neural field.
+
+**[Time-Series Forecasting Experiments](https://github.com/joshuadefreitas/time-series-experiments)**  
+Controlled experiments in forecasting, from seasonality and volatility to structural breaks and chaos.
+
+**[Clock Dataset](https://github.com/SekiyaLab/clock-dataset)**  
+A study of point-in-time data and the effect of hindsight on historical decisions. Historical work from SekiyaLab.
+
+## Technology landscape
+
+| Domain | Tools and methods |
+| :--- | :--- |
+| Data & databases | Python · SQL · data modelling · pipelines |
+| AI & numerical computing | NumPy · statistical modelling · simulation |
+| Software & systems | Python · Rust · TypeScript · Node.js |
+| Graphics & computation | JavaScript · WebGPU · Vulkan |
+| Infrastructure | Linux · Git · GitHub Actions |
+
+---
+
+[GitHub repositories](https://github.com/joshuadefreitas?tab=repositories) · [Historical SekiyaLab work](https://github.com/SekiyaLab/clock-dataset)
