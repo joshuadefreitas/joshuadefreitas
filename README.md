@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/hero-field-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/hero-field-light.svg">
-  <img src="assets/portfolio/hero-field-light.svg" alt="A woven field of mathematical curves, forming a fluid surface" width="100%">
-</picture>
+<img src="assets/portfolio/hero-strategist.webp" alt="A watchful creature considers pieces on a branching game board" width="100%">
 
 # Joshua de Freitas
 
