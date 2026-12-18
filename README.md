@@ -43,9 +43,6 @@ Sekiya investigates how intelligent agents and economic systems form expectation
 **[Neural Field Study](https://github.com/joshuadefreitas/neural-field-study)**  
 A reproducible, interactive study of activity propagation in a synthetic neural field.
 
-**[Time-Series Forecasting Experiments](https://github.com/joshuadefreitas/time-series-experiments)**  
-Controlled experiments in forecasting, from seasonality and volatility to structural breaks and chaos.
-
 **[Clock Dataset](https://github.com/SekiyaLab/clock-dataset)**  
 A study of point-in-time data and the effect of hindsight on historical decisions. Historical work from SekiyaLab.
 
