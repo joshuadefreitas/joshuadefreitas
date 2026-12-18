@@ -8,7 +8,7 @@
 
 Software, design, complex systems, and whatever else seemed like a good idea at the time.
 
-I work across data, computation and software, with an interest in the way simple rules give rise to complicated behaviour.
+I work across data, computation and software, with a particular interest in economics, game theory and the complex behaviour that emerges when people and systems interact.
 
 ## Areas of interest
 
