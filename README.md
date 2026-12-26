@@ -4,7 +4,7 @@ Engineer in Madrid. I am interested in how people, markets and machines form exp
 
 <table><tr>
 <td width="50%" valign="top"><h3><a href="https://github.com/SekiyaHQ">Sekiya</a></h3>Research in computational economics and agentic games. Electricity price forecasting, strategic behaviour of artificial agents, and the statistics needed to judge both.</td>
-<td width="50%" valign="top"><h3><a href="https://github.com/Veceryl">Veceryl</a></h3>A creative studio: art, computation, cinema, objects and design. Each piece starts with a question and ends with a reviewed artefact.</td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Veceryl">Veceryl</a></h3>A creative studio: art, computation, cinema, objects and design. Each piece finds its own form.</td>
 </tr></table>
 
 ### Ground I work on
