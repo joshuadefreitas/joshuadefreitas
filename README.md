@@ -1,77 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-light.svg">
-  <img alt="Two time rails showing observations, delayed availability, corrections, and an information cutoff" src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/hero-light.svg">
-</picture>
-
 # Joshua de Freitas
 
-Developer tools, simulations, research systems, and whatever else seemed like a good idea at the time. 😈
+Engineer in Madrid. Computation, economics, game theory, intelligence and creative work.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/focus-strip-light.svg" alt="Focus: Developer tools, Autonomous systems, Simulation, Quantitative research, Systems &amp; security" width="480"></picture>
-
-### What I build
-
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-developer-tools-light.svg" alt="Developer tools" width="200"></picture><br>
-<sub>Tools for seeing what coding agents are really up to.</sub>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/SekiyaHQ"><img src="sekiya.png" width="160" alt="Sekiya"></a>
+<br><br>
+<b><a href="https://github.com/SekiyaHQ">Sekiya</a></b><br>
+An independent research institute studying how intelligent agents and economic systems form expectations, interact and decide under uncertainty.
 </td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-autonomous-systems-light.svg" alt="Autonomous systems" width="200"></picture><br>
-<sub>Agents that do real work, plus a record of how they did it.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-simulation-light.svg" alt="Simulation &amp; GPU" width="200"></picture><br>
-<sub>Simulation and GPU compute that gives the same numbers every time.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-quantitative-research-light.svg" alt="Quantitative research" width="200"></picture><br>
-<sub>Point-in-time data, careful evaluation, and the occasional null result.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-research-infrastructure-light.svg" alt="Research infrastructure" width="200"></picture><br>
-<sub>Claims written down before the data shows up, so a study can't quietly change its mind.</sub>
-</td>
-<td width="33%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tiles/tile-systems-security-light.svg" alt="Systems &amp; security" width="200"></picture><br>
-<sub>Keeping local tooling locked down, and checking what it actually does.</sub>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Veceryl"><img src="veceryl.png" width="160" alt="Veceryl: a painted V"></a>
+<br><br>
+<b><a href="https://github.com/Veceryl">Veceryl</a></b><br>
+A multidisciplinary creative studio: art, computation, cinema, design and conceptual expression.
 </td>
 </tr>
 </table>
 
-### Current work
+Most of the work is private. What is ready gets shared.
 
-Some of the more interesting stuff is private, so you get what it does, not the code.
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-agentctl-light.svg" alt="agentctl, private, v1, Python" width="360"></picture><br>
-Keeps tabs on coding agents: what ran, what finished, what got interrupted, and where to pick it back up.<br>
-<sub>71 tests · 22 live acceptance checks · 4 review rounds</sub>
-</td>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/cards/card-parity-light.svg" alt="parity, private, v0, Rust · wgpu" width="360"></picture><br>
-Checks that the same computation gives the same answer on different hardware. Harder than it sounds.<br>
-<sub>2 fixtures · equivalence criteria locked in before any backend evidence</sub>
-</td>
-</tr>
-</table>
-
-### More public work
-
-- [**neural-field-study**](https://github.com/joshuadefreitas/neural-field-study) <sub>JavaScript</sub> — A deterministic neural-field model you can replay live in the browser.
-- [**deep-lob**](https://github.com/joshuadefreitas/deep-lob) <sub>Python</sub> — A synthetic order-book study of when overlapping windows make a model look smarter than it is.
-- [**release-equivalence**](https://github.com/joshuadefreitas/release-equivalence) <sub>Python</sub> — When is a new model release actually the same one? Identity, equivalence, rollback.
-- [**clock-dataset**](https://github.com/joshuadefreitas/clock-dataset) <sub>Python</sub> — Point-in-time vs latest data, and how much hindsight sneaks into historical decisions.
-- [**time-series-experiments**](https://github.com/joshuadefreitas/time-series-experiments) <sub>Python</sub> — Forecasting experiments across volatility, regimes, structural breaks and chaos.
-
-### Tools
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-light.svg"><img src="https://raw.githubusercontent.com/joshuadefreitas/joshuadefreitas/main/assets/tech-strip-light.svg" alt="Tools: Python, Rust, TypeScript, Node.js, WebGPU, Vulkan, Linux, GitHub Actions" width="480"></picture>
-
-[LinkedIn](https://www.linkedin.com/in/defreitasjoshua/)
+[Website](https://joshuadefreitas.github.io/) · [LinkedIn](https://www.linkedin.com/in/defreitasjoshua/)
